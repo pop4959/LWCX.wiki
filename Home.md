@@ -1,4 +1,4 @@
-Welcome to the Modern LWC Wiki!
+Welcome to the LWCX Wiki!
 
 LWC is a protection plugin for blocks such as chests, furnaces, doors, or anything else you can think of! It can protect these blocks either automatically or manually, with additional configuration as required. LWC is perfect for giving your players peace of mind, regardless of if you run a small server, or a large network.
 
