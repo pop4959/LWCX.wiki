@@ -106,6 +106,7 @@ Whether hoppers will be blocked by default. If true, you must use '/chopper on' 
 Whether or not to lock a block as soon as it's placed.
 
 `ignoreBlockDestruction: false`
+Whether block breaks will be processed. Do not enable this unless you know what you're doing.
 
 `ignoreLeftClick: false`
 Whether or not to ignore left clicks on a protected block.
