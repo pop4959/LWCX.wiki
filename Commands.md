@@ -71,6 +71,12 @@ For more information read [Protection Flags](../wiki/Protection-Flags)<br />
 **`/lwc menu`**<br />
 The basic version of the menu displays basic commands like `/cprivate` and `/cinfo`. The advanced version lets you see more info and detailed commands.<br />
 
+**`/lwc history <player name>`**<br />
+Search the history.<br />
+
+**`/lwc details <history id>`**<br />
+Display details from "History Id" obtained from "/ lwc history".<br />
+
 ## Admin Commands
 **`/lwc admin view`** - _View a protected inventory as if you were standing beside it using the protection's id._<br />
 **`/lwc admin find`** - _View all protections created by a player_<br />
