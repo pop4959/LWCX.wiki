@@ -81,6 +81,7 @@ Display details from "History Id" obtained from "/ lwc history".<br />
 **`/lwc admin view`** - _View a protected inventory as if you were standing beside it using the protection's id._<br />
 **`/lwc admin find`** - _View all protections created by a player_<br />
 **`/lwc admin forceowner`** - _Change the owner of a protection_<br />
+**`/lwc admin forceownerall`** - _Change the owner of all of a player's protections_<br />
 **`/lwc admin remove`** - _Remove a protection by using its id_<br />
 **`/lwc admin purge`** - _Remove all protections by a player_<br />
 **`/lwc admin cleanup`** - _Attempt to cleanup the database_<br />
