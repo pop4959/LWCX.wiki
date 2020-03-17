@@ -20,4 +20,4 @@
 |:---|:---|
 | lwc.flag.* or lwc.allflags | Gives you access to every usable flag. <ul><li>lwc.flag.redstone</li><li>lwc.flag.magnet</li><li>lwc.flag.autoclose</li><li>lwc.flag.allowexplosions</li></ul>|
 | lwc.mode.* or lwc.allmodes | Gives you access to every usable mode, provided they are already disable <ul><li>lwc.mode.persist</li><li>lwc.mode.droptransfer</li><li>lwc.mode.nospam</li></ul>|
-| lwc.autoprotect | Allows you to auto protect LWC protections regardless of how LWC is configured.|
+| lwc.autoprotect | Will allow you to control whose blocks (Blocks as outlined in the config) will be auto-protected. You need to have disabled lwc.protect before this permission will take effect.|
