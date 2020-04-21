@@ -1,6 +1,6 @@
 Most players will only need to know the basic functions of LWC. That is, protecting blocks and managing said protections.
 
-There are 3 protection types in LWC:
+There are 5 protection types in LWC:
 
 <table>
 
@@ -23,6 +23,19 @@ There are 3 protection types in LWC:
 	<td>
 		The protection has a set password and you need to enter it each time you login. This can of course be shared with other players -- they will be able to access the protection until they log out (after that they will need to re enter it)
 	</td>
+</tr>
+
+<tr>
+	<td> Donation </td>
+	<td>
+		Other players can put things into this protection, but won't be able to take anything out. This can be good for many purposes such as collecting items from people, or crowd sourcing materials for a build.
+	</td>
+</tr>
+
+<tr>
+	<td> Display </td>
+	<td>
+		The contents of the protection may be viewed by others, but they will not be able to put anything in or take anything out. Useful for basic shops, showing off items, reading books in lecterns, and so on.
 </tr>
 
 </table>
