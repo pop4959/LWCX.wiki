@@ -25,13 +25,13 @@ Private means private: only you are able to access the protection unless you gra
 <br />
 **Examples:**<br />
 
-`/lock` - creates a private protection for yourself<br />
+* `/lock` - creates a private protection for yourself<br />
 
-`/cprivate Hidendra g:moderator` - creates a private protection for yourself, Hidendra, and the moderator group<br />
+* `/cprivate Hidendra g:moderator` - creates a private protection for yourself, Hidendra, and the moderator group<br />
 
-`/lwc -c private @pop4959` - creates a private protection for yourself, and pop4959, who may also modify the protection<br />
+* `/lwc -c private @pop4959` - creates a private protection for yourself, and pop4959, who may also modify the protection<br />
 
-`/cmodify t:berlin` - grants access to the protection for all members of the town "berlin" (tested with Towny)<br />
+* `/cmodify t:berlin` - grants access to the protection for all members of the town "berlin" (tested with Towny)<br />
 
 ### **`/cpassword`** - _Password-protect a block_<br />
 Alias of `/lwc -create password`, or `/lwc -c password`<br />
