@@ -53,7 +53,7 @@ Anyone can view the protection's contents, but cannot modify them.<br />
 
 ### **`/cmodify`** - _Modify an existing protection_<br />
 Alias of `/lwc -modify`, or `/lwc -m`<br />
-This command allow the same restriction-arguments as [/cprivate](https://github.com/pop4959/LWCX/wiki/Commands/_edit#cprivate---create-a-private-protection)
+This command allow the same restriction-arguments as [/cprivate](https://github.com/pop4959/LWCX/wiki/Commands#cprivate---create-a-private-protection)
 
 ### **`/cremove`** - _Removes protection from a block_<br />
 Alias of `/unlock`, `/lwc -remove`, or `/lwc -r`<br />
