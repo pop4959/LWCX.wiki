@@ -77,8 +77,7 @@ Note: This flag is not supported when using alternative hopper protection.<br />
 **`/lwc flag hopperout`** - _Controls whether or not hoppers can be used to take items out of a protected block_<br />
 Note: This flag is not supported when using alternative hopper protection.<br />
 
-**`/cexemption` (admin-only)** - _Protection is exempt from being auto removed from LWC_<br />
-Alias of `/lwc flag exemption`<br />
+**`/lwc flag exemption`** - _Protection is exempt from being auto removed from LWC_<br />
 
 For more information read [Protection Flags](./Protection-Flags)<br />
 <br />
