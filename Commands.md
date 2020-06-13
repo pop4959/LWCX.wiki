@@ -102,7 +102,7 @@ Alias of `/lwc mode droptransfer`<br />
 Alias of `/lwc mode nolock`
 
 **No spam mode** will disable protection creation messages.<br />
-**`/nospam`** - _Turns on/off the no-spam mode_<br />
+**`/cnospam`** - _Turns on/off the no-spam mode_<br />
 Alias of `/lwc mode nospam`<br>
 <br />
 ## Admin access
