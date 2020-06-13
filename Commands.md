@@ -71,13 +71,11 @@ Alias of `/lwc flag allowexplosions`<br />
 Note: This flag is functionally equivalent to adding both hopperin + hopperout flags.<br />
 Alias of `/lwc flag hopper`<br />
 
-**`/chopperin`** - _Controls whether or not hoppers can be used to place items into a protected block_<br />
+**`/lwc flag hopperin`** - _Controls whether or not hoppers can be used to place items into a protected block_<br />
 Note: This flag is not supported when using alternative hopper protection.<br />
-Alias of `/lwc flag hopperin`<br />
 
-**`/chopperout`** - _Controls whether or not hoppers can be used to take items out of a protected block_<br />
+**`/lwc flag hopperout`** - _Controls whether or not hoppers can be used to take items out of a protected block_<br />
 Note: This flag is not supported when using alternative hopper protection.<br />
-Alias of `/lwc flag hopperout`<br />
 
 **`/cexemption` (admin-only)** - _Protection is exempt from being auto removed from LWC_<br />
 Alias of `/lwc flag exemption`<br />
