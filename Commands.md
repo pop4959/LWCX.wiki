@@ -82,7 +82,7 @@ Alias of `/lwc flag hopperout`<br />
 **`/cexemption` (admin-only)** - _Protection is exempt from being auto removed from LWC_<br />
 Alias of `/lwc flag exemption`<br />
 
-For more information read [Protection Flags](../Protection-Flags)<br />
+For more information read [Protection Flags](./Protection-Flags)<br />
 <br />
 ## User modes
 
