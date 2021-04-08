@@ -30,9 +30,6 @@ If true, ops will be considered LWC admins (e.g with a Permissions plugin, consi
 `disableHistory: false`
 If true, LWC will not log history about protections. If you are using LWC-Economy and this is disabled, you will NOT receive refunds for purchased protections
 
-`townyBorders: false`
-if true, LWC will only allow protections to be created inside of Towns via the Towny plugin
-
 `groupPrefix: 'group'`
 The permission node prefix that is used to match player groups when no supported permission plugin is found, e.g group.vip matches the player's group as vip
 
@@ -263,3 +260,19 @@ Regions that LWC protections SHOULD be allowed in
         - 'Region1'
 ```
 Regions that LWC protections should NOT be allowed in
+
+# towny.yml (for [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/) integration)
+
+## towny
+
+`townBorders: false`
+If true, LWC will only allow protections to be created inside of Towns via the Towny plugin
+
+`cleanup.plotClear: false`
+Should LWC remove protections when a plot is cleared?
+
+`cleanup.townUnclaim: false`
+Should LWC remove protections when the town is unclaimed?
+
+`cleanup.townRuin: false`
+Should LWC remove protections when a town goes to Ruin?
