@@ -116,6 +116,7 @@ Alias of `/lwc mode nospam`<br>
 **`/lwc admin report`** - _View the LWC performance report_<br />
 **`/lwc admin convert`** - _Convert another plugin's database to LWC_<br />
 **`/lwc admin clear`** - _Either removes all protections or all permissions from the protections_<br />
+**`/lwc admin reload`** - _Reload LWC config_<br />
 <br />
 ## Miscellaneous
 
