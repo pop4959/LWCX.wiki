@@ -9,15 +9,15 @@ If you are using Maven, you can add the following to your pom.xml file. If using
 ```
     <repositories>
         <repository>
-            <id>ender-zone-repo</id>
-            <url>https://ci.ender.zone/plugin/repository/everything/</url>
+            <id>codemc-repo</id>
+            <url>https://repo.codemc.io/repository/maven-public/</url>
         </repository>
     </repositories>
     <dependencies>
         <dependency>
             <groupId>com.griefcraft.lwc</groupId>
             <artifactId>LWCX</artifactId>
-            <version>2.2.6</version>
+            <version>2.2.8</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
