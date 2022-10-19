@@ -15,9 +15,9 @@ If you are using Maven, you can add the following to your pom.xml file. If using
     </repositories>
     <dependencies>
         <dependency>
-            <groupId>com.griefcraft.lwc</groupId>
-            <artifactId>LWCX</artifactId>
-            <version>2.2.8</version>
+            <groupId>com.griefcraft</groupId>
+            <artifactId>lwc</artifactId>
+            <version>2.2.9-dev</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
