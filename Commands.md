@@ -28,6 +28,11 @@ Anyone can put items inside the protection, but they cannot be taken back out.<b
 Alias of `/lwc -create display`, or `/lwc -c display`<br />
 Anyone can view the protection's contents, but cannot modify them.<br />
 <br />
+
+**`/cdefault`** - _Determines a player for all future protections_<br />
+The player that you include on this command, will always be added to all future protections created automatically.<br />
+<br />
+
 ## Protection management
 
 **`/cmodify`** - _Modify an existing protection_<br />
