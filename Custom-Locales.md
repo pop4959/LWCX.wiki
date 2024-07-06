@@ -1,4 +1,4 @@
-LWC supports a wide selection of default locales (languages), which you can view [here](https://github.com/pop4959/LWCX/tree/master/src/lang).
+LWC supports a wide selection of default locales (languages), which you can view [here](https://github.com/pop4959/LWCX/tree/master/src/main/resources/lang).
 
 If the locales provided are not sufficient enough for the needs of your server, it is quite easy to create your own. Just make a file called `lwc_LOCALE.properties` in the `plugins/LWC/locale` folder, where `LOCALE` would be the name of your locale.
 
