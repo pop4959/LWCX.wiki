@@ -1,7 +1,19 @@
 Installing LWC is a very simple three-step process.
 
-* Download the [latest stable release](https://www.spigotmc.org/resources/lwc-extended.69551/history) from the LWCX Spigot resource page, or the [latest development build](https://ci.ender.zone/job/LWCX/) from the LWCX build server. Please note that development builds should only be used at your own risk.
-* Place `LWCX.jar` into your `plugins` folder
-* Restart your server
+1. Download the correct version for your server. There is a Paper version and a Spigot version. While both should be mostly interchangeable, you might encounter minor errors or warnings if you choose the incorrect version. While development versions are listed here, please use those at your own risk, only if something doesn't work on the latest version.
+  
+    You can download Paper builds here:
+    - [Latest](https://modrinth.com/plugin/lwc)
+    - [Development versions](https://ci.codemc.io/view/Author/job/pop4959/job/LWC%20Paper/)
+
+    You can download Spigot builds here:
+    - MC 1.8.8-1.12.2: [LWCX 1.9.7](https://www.spigotmc.org/resources/lwc-extended.69551/download?version=285076)
+    - MC 1.13.0-1.17.1: [LWCX 2.2.8](https://www.spigotmc.org/resources/lwc-extended.69551/download?version=458415)
+    - MC 1.18.0-1.20.4: [LWCX 2.3.2](https://www.spigotmc.org/resources/lwc-extended.69551/download?version=530340)
+    - MC 1.20.6-1.21.x: [LWCX 2.4.2](https://www.spigotmc.org/resources/lwc-extended.69551/download?version=625728)
+    - [Latest](https://www.spigotmc.org/resources/lwc-extended.69551/updates)
+    - [Development versions](https://ci.codemc.io/view/Author/job/pop4959/job/LWC/)
+2. Place `LWCX.jar` into your `plugins` folder
+3. Restart your server
 
 Once the server is restarted you will be able to immediately protect blocks. Continue on to [[Getting Started]] if you don't know how to use LWC.
