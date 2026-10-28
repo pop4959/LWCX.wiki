@@ -1,6 +1,6 @@
 Installing LWC is a very simple three-step process.
 
-1. Download the correct version for your server. There is a Paper version and a Spigot version. While both should be mostly interchangeable, you might encounter minor errors or warnings if you choose the incorrect version. While development versions are listed here, please use those at your own risk, only if something doesn't work on the latest version.
+1. Download the correct version for your server. **There is a Paper version and a Spigot version, and you should use the one matching your server.** On Paper 1.21.11 and newer, the Spigot version logs an error on startup and some features (such as copper golem protection and shelves) won't work. Development versions are listed below too, but please use those at your own risk, only if something doesn't work on the latest version.
   
     You can download Paper builds here:
     - [Latest](https://modrinth.com/plugin/lwc)
